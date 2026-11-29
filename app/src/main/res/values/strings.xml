@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iOS 26 Widgets</string>
+    <string name="widget_small_label">iOS 26 Stack (Kecil)</string>
+    <string name="widget_wide_label">iOS 26 Stack (Lebar)</string>
+    <string name="widget_small_desc">Tumpukan widget ala iOS 26 — geser untuk berganti</string>
+    <string name="widget_wide_desc">Tumpukan widget lebar ala iOS 26 — geser untuk berganti</string>
+    <string name="empty">Buka aplikasi untuk memilih kartu</string>
+</resources>
