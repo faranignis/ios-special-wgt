@@ -18,6 +18,8 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
+            // Ditandatangani dengan kunci debug agar APK release langsung bisa dipasang.
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
     compileOptions {

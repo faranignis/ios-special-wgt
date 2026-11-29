@@ -22,14 +22,14 @@ Visual memakai aset dari paket `wg_ios26` (jam, cuaca, catatan, baterai, dll.).
 ## Build
 ### Lewat GitHub Actions (tanpa Android Studio)
 1. Push repo ini ke GitHub.
-2. Tab **Actions** → workflow **Build APK** (jalan otomatis setiap push) → unduh artifact `ios26-widgets-debug`.
+2. Tab **Actions** → workflow **Build APK** (jalan otomatis setiap push) → unduh artifact `ios26-widgets`.
 3. Untuk rilis: `git tag v1.0.0 && git push --tags` → APK terlampir di halaman Releases.
 
 ### Lokal
 Butuh JDK 17 dan Android SDK (API 34).
 ```
-./gradlew assembleDebug
-# hasil: app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleRelease
+# hasil: app/build/outputs/apk/release/app-release.apk
 ```
 Atau buka folder ini di Android Studio dan tekan Run.
 
